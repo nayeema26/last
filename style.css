@@ -1,0 +1,74 @@
+body
+{
+    margin:0px;
+    font-family: 'Poppins', sans-serif;
+}
+.outerbox
+{
+    height:100vh;
+    width:100%;
+    background-image: url("bg2.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.login-box
+{
+    padding: 30px;
+    width: 280px;
+    border-radius: 10px;
+    text-align: center;
+}
+.login-box h2
+{
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+.login-box input
+{
+    width: 100%; 
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid rgb(145, 40, 121);
+    font-family: 'Poppins', sans-serif;
+}
+.login-box input[type="submit"]
+{
+    background-color: rgba(95, 27, 72, 0.373);
+    color: rgba(165, 42, 95, 0.641);
+    border: none;
+    cursor: pointer;
+}
+.login-box a
+{
+    display: block;
+    margin-top: 10px;
+    text-decoration: none;
+    font-size: 14px;
+    color: rgba(255, 0, 140, 0.49);
+}
+*
+{
+    margin: 0;
+    padding: 0;
+}
+body
+{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(136, 28, 92);
+    background-image: url("l1.jpg");
+    background-size: 100% 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#output
+{
+    font-size: 3rem;
+    font-weight: bold;
+    padding: 20px 40px;
+}

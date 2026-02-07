@@ -1,0 +1,22 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+body
+{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(136, 28, 92);
+    background-image: url("l1.jpg");
+    background-size: 100% 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#output
+{
+    font-size: 3rem;
+    font-weight: bold;
+    padding: 20px 40px;
+}
